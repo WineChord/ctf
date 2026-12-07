@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified": "2026-07-28",
+  "verified": "2026-12-07",
   "sources": [
     {
       "id": "wikimedia-big-endian",
@@ -193,6 +193,108 @@
       "status": "exception",
       "requires_reference": false,
       "reason": "当前由文本、表格或代码承担解释，未引入来源与语义都足够清晰的图表"
+    },
+    {
+      "page": "docs/crypto/foundations.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/crypto/practice.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/forensics/practice.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/fundamentals/linux.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/fundamentals/network.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/fundamentals/python.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/guide/competition.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/guide/first-week.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/guide/progress.md",
+      "status": "exception",
+      "requires_reference": false,
+      "reason": "阶段记录由表单和记录表呈现，不涉及需要单独插图的技术结构"
+    },
+    {
+      "page": "docs/guide/review.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/misc/practice.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/pwn/memory.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/pwn/practice.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/reverse/assembly.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/reverse/practice.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/web/data-flow.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
+    },
+    {
+      "page": "docs/web/practice.md",
+      "status": "exception",
+      "requires_reference": true,
+      "reason": "练习顺序由题单、表格和原创代码样本呈现，输入与结果可以直接核对"
     }
   ]
 }

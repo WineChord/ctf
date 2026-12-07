@@ -2,6 +2,10 @@
 
 数字取证从原始数据重建“发生了什么、何时发生、证据有多强”。CTF 取证同样需要保全原始附件、区分事实与推断，并用多个数据源交叉验证。
 
+## 阅读与练习顺序
+
+先按[练习与原创样本](practice.md)从字符串、元数据和文件嵌套开始，再学习流量、文件字段和时间线。下方知识地图用于检查证据与分析流程。
+
 ## 证据层次
 
 <figure class="ctf-figure ctf-figure--wide" id="fig-nist-forensic-process" data-asset="nist-forensic-process" data-source="nist-sp-800-86" markdown="1">

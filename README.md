@@ -9,6 +9,10 @@
 
 ## 内容范围
 
+从[最初十四天](https://www.wineandchord.com/ctf/guide/first-week/)开始，或按[完整学习路线](https://www.wineandchord.com/ctf/guide/roadmap/)选择阶段。路线包含平台题单、原理、原创样本、自测与比赛训练；周次是参考，以独立复现和自测决定进度。
+
+[学习进度](https://www.wineandchord.com/ctf/guide/progress/)在当前浏览器保存阶段与笔记，支持导出和导入备份。
+
 - Web、Pwn、逆向、密码学、数字取证与 Misc。
 - Linux、网络、字节表示、调试与自动化等共同基础。
 - 从观察、假设、实验到验证的解题方法。
@@ -25,9 +29,11 @@ python -m pip install -r requirements.txt
 python scripts/check_content.py
 python scripts/check_copywriting.py
 python scripts/check_figures.py
+python scripts/check_media_policy.py
 python scripts/check_python.py
 python scripts/check_rendering.py
 mkdocs build --strict
+python scripts/check_links.py --site-dir site
 python scripts/check_copywriting.py --site-dir site
 python scripts/check_figures.py --site-dir site
 python scripts/check_rendering.py --site-dir site --browser
@@ -41,6 +47,7 @@ mkdocs serve
 - `docs/`：网站正文
 - `mkdocs.yml`：站点配置与导航
 - `scripts/check_content.py`：内容与敏感信息模式检查
+- `scripts/check_links.py`：构建后的本地导航、资源与章节锚点检查
 - `scripts/check_copywriting.py`：中英文混排、数字单位与全角标点检查
 - `scripts/check_figures.py`：图表来源、许可、资产、位置与渲染检查
 - `scripts/check_python.py`：逐个检查完整 Python 代码块

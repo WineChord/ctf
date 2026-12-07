@@ -3,6 +3,101 @@
   --wc-inline-math-vertical-align: baseline;
 }
 
+.ctf-home-intro,
+.ctf-progress-summary {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.6rem;
+  padding: 1rem 1.2rem;
+  margin-block: 1.4rem;
+  background: var(--md-code-bg-color);
+}
+
+.ctf-home-intro .md-button {
+  margin: 0.35rem 0.4rem 0.35rem 0;
+  font-size: 0.76rem;
+}
+
+.ctf-progress-stage {
+  padding: 0.6rem 0 1.2rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.ctf-progress-stage label {
+  display: block;
+  margin-block: 0.5rem 0.3rem;
+  font-size: 0.76rem;
+}
+
+.ctf-progress-stage select,
+.ctf-progress-stage textarea {
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: 0.3rem;
+  font: inherit;
+  padding: 0.55rem;
+  max-width: 100%;
+}
+
+.ctf-progress-stage select {
+  min-height: 2.3rem;
+  min-width: 10rem;
+}
+
+.ctf-progress-stage textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.ctf-progress-stage textarea::placeholder {
+  color: var(--md-default-fg-color--light);
+  opacity: 1;
+}
+
+.ctf-progress-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.ctf-progress-actions button,
+.ctf-progress-file {
+  border: 1px solid var(--md-primary-fg-color);
+  color: var(--md-typeset-a-color);
+  background: var(--md-default-bg-color);
+  border-radius: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  font: inherit;
+  min-height: 2.2rem;
+}
+
+#ctf-progress-import {
+  max-width: 100%;
+  font-size: 0.7rem;
+}
+
+#ctf-progress-meter {
+  width: 100%;
+  height: 0.8rem;
+  accent-color: var(--md-primary-fg-color);
+}
+
+#ctf-progress-message {
+  font-size: 0.74rem;
+  min-height: 1.6em;
+}
+
+.ctf-progress-stage :is(select, textarea):focus-visible,
+.ctf-progress-actions :is(button, input):focus-visible {
+  outline: 3px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+
 .md-typeset span.arithmatex {
   display: inline-block;
   max-width: none;

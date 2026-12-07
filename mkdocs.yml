@@ -1,5 +1,5 @@
 site_name: CTF
-site_description: CTF 与安全知识库：从原理、实验到复盘
+site_description: CTF 学习手册：连续题单、原理、自测与比赛训练
 site_author: WineChord
 site_url: https://www.wineandchord.com/ctf/
 repo_name: WineChord/ctf
@@ -36,6 +36,7 @@ theme:
     - navigation.indexes
     - navigation.path
     - navigation.top
+    - navigation.footer
     - toc.follow
     - search.suggest
     - search.highlight
@@ -89,6 +90,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/mathjax.js
+  - javascripts/progress.js
   - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
 
 extra:
@@ -99,20 +101,43 @@ extra:
 
 nav:
   - 首页: index.md
-  - 方法与环境:
-      - 学习路线: guide/roadmap.md
+  - 开始学习:
+      - 完整学习路线: guide/roadmap.md
+      - 最初十四天: guide/first-week.md
+      - 学习进度: guide/progress.md
+      - 题解与复习: guide/review.md
+      - 从练习到比赛: guide/competition.md
       - 解题方法: guide/methodology.md
       - 合法边界与实验安全: guide/lab-safety.md
       - 工具与工作台: guide/tooling.md
   - 共同基础:
       - 知识地图: fundamentals/index.md
+      - Linux 练习路线: fundamentals/linux.md
+      - Python 解题工作台: fundamentals/python.md
+      - 网络与 HTTP: fundamentals/network.md
       - 字节、编码与端序: fundamentals/bytes-encoding.md
-  - Web 安全: web/index.md
-  - Pwn: pwn/index.md
-  - 逆向工程: reverse/index.md
-  - 密码学: crypto/index.md
-  - 数字取证: forensics/index.md
-  - Misc: misc/index.md
+  - Web 安全:
+      - 知识地图: web/index.md
+      - 连续题单: web/practice.md
+      - 从请求到数据流: web/data-flow.md
+  - 密码学:
+      - 知识地图: crypto/index.md
+      - 连续题单: crypto/practice.md
+      - 从字节到密码关系: crypto/foundations.md
+  - 数字取证:
+      - 知识地图: forensics/index.md
+      - 练习与原创样本: forensics/practice.md
+  - 逆向工程:
+      - 知识地图: reverse/index.md
+      - 练习路线: reverse/practice.md
+      - 汇编与调试: reverse/assembly.md
+  - Pwn:
+      - 知识地图: pwn/index.md
+      - 连续题单: pwn/practice.md
+      - 内存与保护: pwn/memory.md
+  - Misc:
+      - 知识地图: misc/index.md
+      - 原创小练习: misc/practice.md
   - Writeup:
       - 索引: writeups/index.md
       - 写作模板: writeups/template.md
